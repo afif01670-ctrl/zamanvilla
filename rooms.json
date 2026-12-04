@@ -1,0 +1,28 @@
+{
+  "title": "Zaman Villa",
+  "whatsapp": "",
+  "phone": "",
+  "note": "Edit this file to add, remove or confirm rooms. status: \"available\", \"unconfirmed\" or \"rented\". Set \"hidden\": true to hide a room.",
+  "rooms": [
+    {
+      "id": "5th-floor",
+      "name": "5th Floor Flat",
+      "bedrooms": 5,
+      "rent": 16000,
+      "status": "unconfirmed",
+      "availableFrom": "August 2026",
+      "details": "Back (north) side has no building. Dedicated water tank. Desco and Titas prepaid, other bills under rent. Advance: 1 month.",
+      "images": ["images/photo-1.jpeg", "images/photo-2.jpeg", "images/photo-3.jpeg"]
+    },
+    {
+      "id": "3rd-floor",
+      "name": "3rd Floor Flat",
+      "bedrooms": 3,
+      "rent": 16000,
+      "status": "unconfirmed",
+      "availableFrom": "August 2026",
+      "details": "Back (north) side has no building. Dedicated water tank. Desco and Titas prepaid, other bills under rent. Advance: 1 month.",
+      "images": ["images/photo-4.jpeg", "images/photo-5.jpeg", "images/photo-6.jpeg"]
+    }
+  ]
+}
